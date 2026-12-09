@@ -1,0 +1,82 @@
+/* Página de inicio de Cuentajolote (las páginas legales usan solo style.css). */
+
+.inicio {
+  max-width: 860px;
+}
+
+.portada {
+  text-align: center;
+  padding: 16px 0 8px;
+}
+
+.portada .icono {
+  width: 128px;
+  height: 128px;
+  border-radius: 28px;
+  box-shadow: 0 8px 24px rgba(43, 34, 56, 0.18);
+}
+
+.portada h1 {
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  margin: 20px 0 8px;
+  line-height: 1.15;
+}
+
+.lema {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 8px;
+}
+
+.detalle {
+  color: var(--tenue);
+  font-size: 0.95rem;
+  margin: 0 0 24px;
+}
+
+.boton {
+  display: inline-block;
+  background: var(--acento);
+  color: #fff;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 999px;
+}
+
+.boton:hover {
+  text-decoration: none;
+  filter: brightness(1.05);
+}
+
+section {
+  margin-top: 2.5rem;
+}
+
+
+
+
+
+.preguntas details {
+  border-bottom: 1px solid var(--linea);
+  padding: 10px 0;
+}
+
+.preguntas summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--texto);
+}
+
+.preguntas details p {
+  margin: 8px 0 4px;
+}
+
+.legales {
+  columns: 2;
+}
+
+footer {
+  margin-top: 3rem;
+  color: var(--tenue);
+  font-size: 0.85rem;
+}
